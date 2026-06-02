@@ -1,0 +1,61 @@
+Enhanced Malaysia 7 Cities City-Metropolitan Area Dataset Package
+Three-round validation report
+Generated: 2026-05-31
+========================================================================
+
+Round 1: structural row-count checks
+PASS | annual_overview: got 14, expected 14
+PASS | monthly_congestion: got 336, expected 336
+PASS | rush_hour_clean: got 28, expected 28
+PASS | heatmap_long: got 7056, expected 7056
+PASS | apd_summary: got 28, expected 28
+PASS | pai_edp_summary: got 14, expected 14
+PASS | heatmap_signatures: got 42, expected 42
+PASS | regime_classification: got 7, expected 7
+PASS | policy_engineering_context: got 7, expected 7
+PASS | tomtom_coverage_proof: got 7, expected 7
+PASS | enhanced_access_audit: got 70, expected 70
+PASS | city_centroids: got 7, expected 7
+
+Round 2: analytical logic and path checks
+PASS | APD has 4 indicators per city
+PASS | PAI/EDP has 2 scales per city
+PASS | Heatmap signatures has 3 indicators x 2 scales per city
+PASS | Every EDP TT10 is positive
+PASS | Every EDP congestion is positive
+PASS | Every EDP speed is negative
+PASS | OSM corrected boundary paths exist
+PASS | OSM corrected edge paths exist
+PASS | Coverage proof cities equal analytical cities
+PASS | Centroid coordinates non-missing
+
+Round 3: package file and reproducibility checks
+PASS | data/processed/TomTom_Malaysia_7Cities_City_Metro_2025_Master_ENHANCED.xlsx
+PASS | data/processed/paper_ready/13_APD_summary.csv
+PASS | data/processed/paper_ready/14_PAI_EDP_summary.csv
+PASS | data/processed/paper_ready/15_heatmap_signatures.csv
+PASS | data/processed/paper_ready/16_regime_classification.csv
+PASS | data/processed/paper_ready/17_policy_engineering_context.csv
+PASS | data/processed/paper_ready/18_tomtom_malaysia_coverage_proof.csv
+PASS | data/processed/paper_ready/19_access_audit_enhanced.csv
+PASS | data/processed/paper_ready/20_city_centroids_map_labels.csv
+PASS | scripts/05_compute_apd_pai_edp.py
+PASS | scripts/06_compute_heatmap_signatures.py
+PASS | scripts/07_cluster_regimes.py
+PASS | scripts/08_make_figures.py
+PASS | scripts/09_make_tables.py
+PASS | scripts/10_export_submission_assets.py
+PASS | scripts/11_validate_enhanced_package.py
+PASS | outputs/figures/Fig_APD_normalized_difference.png
+PASS | outputs/figures/Fig_EDP_PM_AM_TT10.png
+PASS | outputs/figures/Fig_heatmap_PM_dominance.png
+PASS | outputs/figures/Fig_regime_classification.png
+PASS | outputs/tables/Table_annual_paired_descriptive.csv
+PASS | outputs/tables/Table_APD_normalized_differences.csv
+
+Overall validation status: PASS
+
+Notes:
+- PT/ITS/signal/transit variables are ordinal contextual proxies only and should not be used as causal variables.
+- TomTom City/Metro boundaries are platform-reported and proprietary; this package does not reconstruct those boundaries.
+- Figures generated in this environment may use font fallback if Times New Roman is unavailable; scripts request Times New Roman and will use it when installed locally.

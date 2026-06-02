@@ -1,0 +1,24 @@
+Enhanced package validation
+================================
+PASS: 01_annual_overview: got=14, expected=14
+PASS: 02_monthly_congestion: got=336, expected=336
+PASS: 03_rush_hour_clean: got=28, expected=28
+PASS: 04_heatmap_long: got=7056, expected=7056
+PASS: 13_APD_summary: got=28, expected=28
+PASS: 14_PAI_EDP_summary: got=14, expected=14
+PASS: 15_heatmap_signatures: got=42, expected=42
+PASS: 16_regime_classification: got=7, expected=7
+PASS: 17_policy_context: got=7, expected=7
+PASS: 18_tomtom_coverage: got=7, expected=7
+PASS: 19_access_audit_enhanced: got=70, expected=70
+PASS: 20_city_centroids: got=7, expected=7
+PASS: 13_APD_summary.csv: got=exists, expected=exists
+PASS: 14_PAI_EDP_summary.csv: got=exists, expected=exists
+PASS: 15_heatmap_signatures.csv: got=exists, expected=exists
+PASS: 16_regime_classification.csv: got=exists, expected=exists
+PASS: 17_policy_engineering_context.csv: got=exists, expected=exists
+PASS: 18_tomtom_malaysia_coverage_proof.csv: got=exists, expected=exists
+PASS: 19_access_audit_enhanced.csv: got=exists, expected=exists
+PASS: 20_city_centroids_map_labels.csv: got=exists, expected=exists
+
+Overall: PASS

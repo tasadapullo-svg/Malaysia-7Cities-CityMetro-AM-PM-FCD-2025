@@ -1,0 +1,8 @@
+﻿source_file,repo_file,original_size_mb,compressed_size_mb,note
+data/raw/osm_road_edges/George_Town_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/George_Town_osm_drive_edges.geojson.gz,10.382,1.341,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Ipoh_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Ipoh_osm_drive_edges.geojson.gz,19.825,2.165,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Johor_Bahru_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Johor_Bahru_osm_drive_edges.geojson.gz,34.183,3.829,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Kajang_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Kajang_osm_drive_edges.geojson.gz,18.796,2.082,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Kota_Bharu_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Kota_Bharu_osm_drive_edges.geojson.gz,1.251,0.156,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Kuala_Lumpur_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Kuala_Lumpur_osm_drive_edges.geojson.gz,18.857,2.367,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.
+data/raw/osm_road_edges/Seberang_Perai_osm_drive_edges.geojson,data/raw/osm_road_edges_compressed/Seberang_Perai_osm_drive_edges.geojson.gz,28.575,3.381,Stored as .geojson.gz to keep each GitHub file below 25 MB; decompress before direct GIS use.

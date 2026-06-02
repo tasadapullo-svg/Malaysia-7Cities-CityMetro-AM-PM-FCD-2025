@@ -1,0 +1,26 @@
+# Generated figure inventory
+
+- `Fig1_study_area_map.png` — 5300×1633 px, 492.4 KB
+- `Fig1_study_area_map_300dpi.png` — 5300×1633 px, 492.4 KB
+- `Fig1_study_area_map_300dpi.tiff` — 5300×1633 px, 606.9 KB
+- `Fig1_study_area_map_600dpi.png` — 10599×3267 px, 1189.1 KB
+- `Fig2_diagnostic_framework.png` — 3750×1878 px, 532.2 KB
+- `Fig2_diagnostic_framework_300dpi.png` — 3750×1878 px, 532.2 KB
+- `Fig2_diagnostic_framework_300dpi.tiff` — 3750×1878 px, 708.7 KB
+- `Fig2_diagnostic_framework_600dpi.png` — 7500×3756 px, 1126.0 KB
+- `Fig3_annual_scale_sensitivity.png` — 5018×2679 px, 625.3 KB
+- `Fig3_annual_scale_sensitivity_300dpi.png` — 5018×2679 px, 625.3 KB
+- `Fig3_annual_scale_sensitivity_300dpi.tiff` — 5018×2679 px, 1375.9 KB
+- `Fig3_annual_scale_sensitivity_600dpi.png` — 10036×5359 px, 1384.8 KB
+- `Fig4_peak_temporal_asymmetry.png` — 4919×2643 px, 648.9 KB
+- `Fig4_peak_temporal_asymmetry_300dpi.png` — 4919×2643 px, 648.9 KB
+- `Fig4_peak_temporal_asymmetry_300dpi.tiff` — 4919×2643 px, 3163.1 KB
+- `Fig4_peak_temporal_asymmetry_600dpi.png` — 9840×5286 px, 1430.7 KB
+- `Fig5_diagnostic_regimes.png` — 4837×2472 px, 575.9 KB
+- `Fig5_diagnostic_regimes_300dpi.png` — 4837×2472 px, 575.9 KB
+- `Fig5_diagnostic_regimes_300dpi.tiff` — 4837×2472 px, 3011.0 KB
+- `Fig5_diagnostic_regimes_600dpi.png` — 9674×4945 px, 1371.9 KB
+- `Fig6_robustness_intervention_matrix.png` — 4562×2318 px, 536.4 KB
+- `Fig6_robustness_intervention_matrix_300dpi.png` — 4562×2318 px, 536.4 KB
+- `Fig6_robustness_intervention_matrix_300dpi.tiff` — 4562×2318 px, 1176.3 KB
+- `Fig6_robustness_intervention_matrix_600dpi.png` — 9126×4635 px, 1183.3 KB

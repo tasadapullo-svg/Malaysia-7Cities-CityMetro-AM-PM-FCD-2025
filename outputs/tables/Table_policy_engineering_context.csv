@@ -1,0 +1,8 @@
+﻿city,public_transport_supply_proxy_0_3,its_signal_proxy_0_3,transit_context_note,its_context_note
+George Town,1.7,2,Rapid Penang bus routes serve Penang Island; ferry service connects the island-mainland system.,Penang state has PiTTS / intelligent transport information context; use as ordinal contextual descriptor only.
+Kota Bharu,1.2,1,"BAS.MY Kota Bharu reports 16 routes covering 11 local authority areas, 854.0 km coverage, 64 buses.",No strong public evidence of city-wide advanced ITS/signal coordination; coded basic.
+Kuala Lumpur,3.0,3,"Rapid KL integrated map covers LRT, MRT, Monorail and BRT Sunway Line.",DBKL/KLCCC manages traffic through command/control and traffic information functions.
+Seberang Perai,2.7,2,"Rapid Penang lists Seberang Prai bus routes; Penang Sentral is an integrated terminal with rail, land and sea connectivity.",Penang-state PiTTS context is used as a moderate ITS information proxy.
+Johor Bahru,1.8,2,Cross-border rail project context is important but not treated as operational 2025 city transit capacity.,MBJB traffic-system context and later smart traffic-light development are recorded as contextual ITS evidence.
+Ipoh,1.3,1,"BAS.MY Ipoh reports 16 routes, 442.8 km coverage, 51 buses.",No strong public evidence of city-wide advanced ITS/signal coordination; coded basic.
+Kajang,2.0,1,MRT Corp describes the Kajang Line as a 46-km MRT line ending in Kajang.,No strong official evidence of city-wide advanced ITS/signal coordination in Kajang; coded basic.

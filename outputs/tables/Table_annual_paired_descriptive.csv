@@ -1,0 +1,15 @@
+﻿city,scale,avg_congestion_percent,avg_travel_time_10km_seconds,avg_speed_rush_hour_kmh,avg_distance_15min_km
+George Town,City,56.7,1600,19.9,5.6
+George Town,Metro,51.6,1300,23.5,6.9
+Kota Bharu,City,47.9,1395,22.3,6.5
+Kota Bharu,Metro,36.0,1056,30.4,8.5
+Kuala Lumpur,City,43.4,1075,25.4,8.4
+Kuala Lumpur,Metro,39.1,914,30.3,9.9
+Seberang Perai,City,42.4,876,33.5,10.3
+Seberang Perai,Metro,37.0,861,35.1,10.5
+Johor Bahru,City,39.5,1241,25.8,7.3
+Johor Bahru,Metro,38.8,960,31.3,9.4
+Ipoh,City,34.4,1333,24.3,6.8
+Ipoh,Metro,30.0,960,33.5,9.4
+Kajang,City,29.4,729,38.9,12.4
+Kajang,Metro,30.1,804,36.1,11.2
